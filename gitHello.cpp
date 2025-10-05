@@ -1,6 +1,6 @@
 #include <iostream>
 
 int main(){
-	std::cout << "Privet Git" << std::endl;
+	std::cout << "Privet sireli Git" << std::endl;
 	return 0;
 }
